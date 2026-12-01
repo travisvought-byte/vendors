@@ -1,6 +1,6 @@
 # Vendor Maps coverage
 
-Built 2026-11-23 by `python -m pipeline.coverage`. Do not edit by hand.
+Built 2026-12-01 by `python -m pipeline.coverage`. Do not edit by hand.
 
 **2270 vendors.** By scope: local 1772, state 200, regional 42, national 256. Another 833 roster entries named only a person and are counted, not listed.
 
@@ -62,20 +62,20 @@ Ohio first, then Pennsylvania, Michigan, Indiana, Kentucky and West Virginia, th
 
 | Source | Status | Last read | Kept | Due in (days) | Last run |
 | --- | --- | --- | ---: | ---: | --- |
-| Ohio Cannabis Ecosystem Directory (organizations) (`owner-ohio-cannabis-directory`) | active |  | 514 |  | ok |
-| Pennsylvania cannabis companies (from the cannabis directory) (`owner-pennsylvania-cannabis-companies`) | active |  | 100 |  | ok |
-| MJBizCon 2026 exhibitors that list Ohio (cannabis directory research file) (`owner-mjbizcon-2026-ohio-exhibitors`) | active |  | 13 |  | ok |
-| Ohio Cannabis Health & Business Summit (OCHBS) 2026 exhibitors (`us-oh-ohio-cannabis-health-business-summit-ochbs-2026`) | active | 2026-11-23 | 98 | 120 | ok |
-| Ohio Cannabis Health & Business Summit (OCHBS) 2026 sponsors (`us-oh-ohio-cannabis-health-business-summit-ochbs-2026-b`) | active | 2026-11-23 | 58 | 120 | ok |
-| Central Ohio Home & Garden Show 2026 sponsors (`us-oh-central-ohio-home-garden-show-2026`) | active | 2026-11-23 | 33 | 180 | ok |
-| Buckeye Wedding Expo 2026 exhibitors (`us-oh-buckeye-wedding-expo-2026`) | active | 2026-11-23 | 47 | 180 | ok |
-| Hemp Fest at Urban Artifact 2026 vendors (`us-oh-hemp-fest-at-urban-artifact-2026`) | active | 2026-11-23 | 15 | 180 | ok |
-| Hemp Fest at Urban Artifact 2026 vendors (`us-oh-hemp-fest-at-urban-artifact-2026-b`) | active | 2026-11-23 | 7 | 180 | ok |
-| Equine Affaire Ohio 2026 exhibitors (`us-oh-equine-affaire-ohio-2026`) | active | 2026-11-23 | 232 | 180 | ok |
-| Bark Bash 2025 vendors (`us-oh-bark-bash-2025`) | active | 2026-11-23 | 93 | 180 | ok |
-| Columbus Building & Renovation Expo 2027 exhibitors (`us-oh-columbus-building-renovation-expo-2027`) | active | 2026-11-23 | 51 | 180 | ok |
-| Columbus Home Improvement Show 2027 exhibitors (`us-oh-columbus-home-improvement-show-2027`) | active | 2026-11-23 | 46 | 180 | ok |
-| Greater Cincinnati Remodeling Expo 2027 exhibitors (`us-oh-greater-cincinnati-remodeling-expo-2027`) | active | 2026-11-23 | 87 | 180 | ok |
+| Ohio Cannabis Ecosystem Directory (organizations) (`owner-ohio-cannabis-directory`) | active | 2026-12-01 | 514 | 30 | ok |
+| Pennsylvania cannabis companies (from the cannabis directory) (`owner-pennsylvania-cannabis-companies`) | active | 2026-12-01 | 100 | 30 | ok |
+| MJBizCon 2026 exhibitors that list Ohio (cannabis directory research file) (`owner-mjbizcon-2026-ohio-exhibitors`) | active | 2026-12-01 | 13 | 365 | ok |
+| Ohio Cannabis Health & Business Summit (OCHBS) 2026 exhibitors (`us-oh-ohio-cannabis-health-business-summit-ochbs-2026`) | active | 2026-11-23 | 98 | 112 | ok |
+| Ohio Cannabis Health & Business Summit (OCHBS) 2026 sponsors (`us-oh-ohio-cannabis-health-business-summit-ochbs-2026-b`) | active | 2026-11-23 | 58 | 112 | ok |
+| Central Ohio Home & Garden Show 2026 sponsors (`us-oh-central-ohio-home-garden-show-2026`) | active | 2026-11-23 | 33 | 172 | ok |
+| Buckeye Wedding Expo 2026 exhibitors (`us-oh-buckeye-wedding-expo-2026`) | active | 2026-11-23 | 47 | 172 | ok |
+| Hemp Fest at Urban Artifact 2026 vendors (`us-oh-hemp-fest-at-urban-artifact-2026`) | active | 2026-11-23 | 15 | 172 | ok |
+| Hemp Fest at Urban Artifact 2026 vendors (`us-oh-hemp-fest-at-urban-artifact-2026-b`) | active | 2026-11-23 | 7 | 172 | ok |
+| Equine Affaire Ohio 2026 exhibitors (`us-oh-equine-affaire-ohio-2026`) | active | 2026-11-23 | 232 | 172 | ok |
+| Bark Bash 2025 vendors (`us-oh-bark-bash-2025`) | active | 2026-11-23 | 93 | 172 | ok |
+| Columbus Building & Renovation Expo 2027 exhibitors (`us-oh-columbus-building-renovation-expo-2027`) | active | 2026-11-23 | 51 | 172 | ok |
+| Columbus Home Improvement Show 2027 exhibitors (`us-oh-columbus-home-improvement-show-2027`) | active | 2026-11-23 | 46 | 172 | ok |
+| Greater Cincinnati Remodeling Expo 2027 exhibitors (`us-oh-greater-cincinnati-remodeling-expo-2027`) | active | 2026-11-23 | 87 | 172 | ok |
 | mobile.eventhub-floorplan.net (`lead-mobile-eventhub-floorplan-net`) | blocked |  |  |  | not run |
 | www.ohiorealtors.org (`lead-www-ohiorealtors-org`) | blocked |  |  |  | not run |
 | issuu.com (`lead-issuu-com`) | blocked |  |  |  | not run |
@@ -90,20 +90,20 @@ Ohio first, then Pennsylvania, Michigan, Indiana, Kentucky and West Virginia, th
 | Ohio RV Supershow 2026/2027, Cleveland (`lead-ohio-rv-supershow-2026-2027-cleveland`) | queued |  |  |  | not run |
 | Multi-Chamber Business Expo (Hilliard/Worthington/Dublin/Westerville), Feb 2026 (`lead-multi-chamber-business-expo-hilliard-worthington`) | queued |  |  |  | not run |
 | Springboro Hometown Expo 2026 (`lead-springboro-hometown-expo-2026`) | queued |  |  |  | not run |
-| CliftonFest 2026 artists (`us-oh-cliftonfest-2026`) | active | 2026-11-23 | 36 | 180 | ok |
-| Haymaker Farmers' Market 2026 vendors (`us-oh-haymaker-farmers-market-2026`) | active | 2026-11-23 | 61 | 90 | ok |
-| Ohayocon 2027 vendors (`us-oh-ohayocon-2027`) | active | 2026-11-23 | 15 | 180 | ok |
-| Taste of Cincinnati 2026 food-vendors (`us-oh-taste-of-cincinnati-2026`) | active | 2026-11-23 | 79 | 180 | ok |
-| Columbus Spring Avant-Garde Art & Craft Show 2026 vendors (`us-oh-columbus-spring-avant-garde-art-craft-show-2026`) | active | 2026-11-23 | 8 | 90 | ok |
-| Great Dayton Food Truck Rally 2025 food-vendors (`us-oh-great-dayton-food-truck-rally-2025`) | active | 2026-11-23 | 11 | 180 | ok |
-| Columbus Winterfair 2026 exhibitors (`us-oh-columbus-winterfair-2026`) | active | 2026-11-23 | 47 | 90 | ok |
-| Columbus Food Truck Festival 2025 food-vendors (`us-oh-columbus-food-truck-festival-2025`) | active | 2026-11-23 | 14 | 180 | ok |
-| Clintonville Farmers Market 2026 vendors (`us-oh-clintonville-farmers-market-2026`) | active | 2026-11-23 | 11 | 90 | ok |
-| SPACE (Small Press and Alternative Comics Expo) 2026 exhibitors (`us-oh-space-small-press-and-alternative-comics-expo-2026`) | active | 2026-11-23 | 26 | 180 | ok |
-| Cuyahoga County Fair 2026 vendors (`us-oh-cuyahoga-county-fair-2026`) | active | 2026-11-23 | 21 | 180 | ok |
-| Cuyahoga County Fair 2026 food-vendors (`us-oh-cuyahoga-county-fair-2026-b`) | active | 2026-11-23 | 47 | 180 | ok |
-| Ohio State Fair 2026 food-vendors (`us-oh-ohio-state-fair-2026`) | active | 2026-11-23 | 6 | 180 | ok |
-| Art on the Mall (University of Toledo) 2026 artists (`us-oh-art-on-the-mall-university-of-toledo-2026`) | active | 2026-11-23 | 1 | 180 | ok |
+| CliftonFest 2026 artists (`us-oh-cliftonfest-2026`) | active | 2026-11-23 | 36 | 172 | ok |
+| Haymaker Farmers' Market 2026 vendors (`us-oh-haymaker-farmers-market-2026`) | active | 2026-11-23 | 61 | 82 | ok |
+| Ohayocon 2027 vendors (`us-oh-ohayocon-2027`) | active | 2026-11-23 | 15 | 172 | ok |
+| Taste of Cincinnati 2026 food-vendors (`us-oh-taste-of-cincinnati-2026`) | active | 2026-11-23 | 79 | 172 | ok |
+| Columbus Spring Avant-Garde Art & Craft Show 2026 vendors (`us-oh-columbus-spring-avant-garde-art-craft-show-2026`) | active | 2026-11-23 | 8 | 82 | ok |
+| Great Dayton Food Truck Rally 2025 food-vendors (`us-oh-great-dayton-food-truck-rally-2025`) | active | 2026-11-23 | 11 | 172 | ok |
+| Columbus Winterfair 2026 exhibitors (`us-oh-columbus-winterfair-2026`) | active | 2026-11-23 | 47 | 82 | ok |
+| Columbus Food Truck Festival 2025 food-vendors (`us-oh-columbus-food-truck-festival-2025`) | active | 2026-11-23 | 14 | 172 | ok |
+| Clintonville Farmers Market 2026 vendors (`us-oh-clintonville-farmers-market-2026`) | active | 2026-11-23 | 11 | 82 | ok |
+| SPACE (Small Press and Alternative Comics Expo) 2026 exhibitors (`us-oh-space-small-press-and-alternative-comics-expo-2026`) | active | 2026-11-23 | 26 | 172 | ok |
+| Cuyahoga County Fair 2026 vendors (`us-oh-cuyahoga-county-fair-2026`) | active | 2026-11-23 | 21 | 172 | ok |
+| Cuyahoga County Fair 2026 food-vendors (`us-oh-cuyahoga-county-fair-2026-b`) | active | 2026-11-23 | 47 | 172 | ok |
+| Ohio State Fair 2026 food-vendors (`us-oh-ohio-state-fair-2026`) | active | 2026-11-23 | 6 | 172 | ok |
+| Art on the Mall (University of Toledo) 2026 artists (`us-oh-art-on-the-mall-university-of-toledo-2026`) | active | 2026-11-23 | 1 | 172 | ok |
 | Taste of Cincinnati 2026 (official vendor page) (`lead-taste-of-cincinnati-2026-official-vendor-page`) | queued |  |  |  | not run |
 | Columbus Winterfair 2026 Art Studio Clearance Sale directory (`lead-columbus-winterfair-2026-art-studio-clearance-sa`) | queued |  |  |  | not run |
 | OHAYOCON 27 Artist Alley (`lead-ohayocon-27-artist-alley`) | queued |  |  |  | not run |
@@ -119,19 +119,19 @@ Ohio first, then Pennsylvania, Michigan, Indiana, Kentucky and West Virginia, th
 | Ohio State Fair (full food vendor map) (`lead-ohio-state-fair-full-food-vendor-map`) | queued |  |  |  | not run |
 | Cleveland Flea (`lead-cleveland-flea`) | queued |  |  |  | not run |
 | Cincinnati Magazine Holiday Market 2025 (`lead-cincinnati-magazine-holiday-market-2025`) | queued |  |  |  | not run |
-| Pennsylvania Farm Show 2026 exhibitors (`us-pa-pennsylvania-farm-show-2026`) | active | 2026-11-23 | 201 | 180 | ok |
-| Summer Cannafest 2025 vendors (`us-pa-summer-cannafest-2025`) | active | 2026-11-23 | 8 | 180 | ok |
-| Making It in Michigan Trade Show 2025 vendors (`us-mi-making-it-in-michigan-trade-show-2025`) | active | 2026-11-23 | 111 | 180 | ok |
-| Motor City Comic Con 2026 vendors (`us-mi-motor-city-comic-con-2026`) | active | 2026-11-23 | 147 | 180 | ok |
-| Motor City Comic Con 2026 artists (`us-mi-motor-city-comic-con-2026-b`) | active | 2026-11-23 | 36 | 180 | ok |
-| Metro Times Cannabis Week 2026 vendors (`us-mi-metro-times-cannabis-week-2026`) | active | 2026-11-23 | 23 | 180 | ok |
-| Ann Arbor Summer Art Fair 2026 artists (`us-mi-ann-arbor-summer-art-fair-2026`) | active | 2026-11-23 | 1 | 180 | ok |
-| Indiana State Fair - Taste of the Fair 2026 food-vendors (`us-in-indiana-state-fair-taste-of-the-fair-2026`) | active | 2026-11-23 | 32 | 180 | ok |
-| Statehouse Market - Holiday Market 2026 vendors (`us-in-statehouse-market-holiday-market-2026`) | active | 2026-11-23 | 37 | 90 | ok |
-| Shaker Village of Pleasant Hill Christmas Market 2025 vendors (`us-ky-shaker-village-of-pleasant-hill-christmas-market-2025`) | active | 2026-11-23 | 31 | 90 | ok |
-| United We Shop 2026 vendors (`us-ky-united-we-shop-2026`) | active | 2026-11-23 | 9 | 90 | ok |
-| Wheeling Heritage Handmade Holiday 2025 vendors (`us-wv-wheeling-heritage-handmade-holiday-2025`) | active | 2026-11-23 | 51 | 90 | ok |
-| Wheeling Handmade Holiday Spring Market 2025 vendors (`us-wv-wheeling-handmade-holiday-spring-market-2025`) | active | 2026-11-23 | 39 | 90 | ok |
+| Pennsylvania Farm Show 2026 exhibitors (`us-pa-pennsylvania-farm-show-2026`) | active | 2026-11-23 | 201 | 172 | ok |
+| Summer Cannafest 2025 vendors (`us-pa-summer-cannafest-2025`) | active | 2026-11-23 | 8 | 172 | ok |
+| Making It in Michigan Trade Show 2025 vendors (`us-mi-making-it-in-michigan-trade-show-2025`) | active | 2026-11-23 | 111 | 172 | ok |
+| Motor City Comic Con 2026 vendors (`us-mi-motor-city-comic-con-2026`) | active | 2026-11-23 | 147 | 172 | ok |
+| Motor City Comic Con 2026 artists (`us-mi-motor-city-comic-con-2026-b`) | active | 2026-11-23 | 36 | 172 | ok |
+| Metro Times Cannabis Week 2026 vendors (`us-mi-metro-times-cannabis-week-2026`) | active | 2026-11-23 | 23 | 172 | ok |
+| Ann Arbor Summer Art Fair 2026 artists (`us-mi-ann-arbor-summer-art-fair-2026`) | active | 2026-11-23 | 1 | 172 | ok |
+| Indiana State Fair - Taste of the Fair 2026 food-vendors (`us-in-indiana-state-fair-taste-of-the-fair-2026`) | active | 2026-11-23 | 32 | 172 | ok |
+| Statehouse Market - Holiday Market 2026 vendors (`us-in-statehouse-market-holiday-market-2026`) | active | 2026-11-23 | 37 | 82 | ok |
+| Shaker Village of Pleasant Hill Christmas Market 2025 vendors (`us-ky-shaker-village-of-pleasant-hill-christmas-market-2025`) | active | 2026-11-23 | 31 | 82 | ok |
+| United We Shop 2026 vendors (`us-ky-united-we-shop-2026`) | active | 2026-11-23 | 9 | 82 | ok |
+| Wheeling Heritage Handmade Holiday 2025 vendors (`us-wv-wheeling-heritage-handmade-holiday-2025`) | active | 2026-11-23 | 51 | 82 | ok |
+| Wheeling Handmade Holiday Spring Market 2025 vendors (`us-wv-wheeling-handmade-holiday-spring-market-2025`) | active | 2026-11-23 | 39 | 82 | ok |
 | artscouncil.ky.gov (`lead-artscouncil-ky-gov`) | blocked |  |  |  | not run |
 | artscouncil.ky.gov (`lead-artscouncil-ky-gov-b`) | blocked |  |  |  | not run |
 | cannacon.org (`lead-cannacon-org`) | blocked |  |  |  | not run |
