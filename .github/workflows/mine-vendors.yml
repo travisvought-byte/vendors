@@ -3,7 +3,7 @@ name: Mine vendor sources
 # Re-pulls every automatic source in pipeline/registry.json (the owner's directories on GitHub,
 # and any event page set up as html-list), re-normalizes the committed rosters, merges, rebuilds
 # the coverage report, runs the checks and publishes. Started by hand (Actions > Mine vendor
-# sources > Run workflow) or on a schedule once the owner sets one.
+# sources > Run workflow) or every Monday on its own.
 
 on:
   workflow_dispatch:
@@ -16,8 +16,8 @@ on:
         description: 'Commit the results to main'
         type: boolean
         default: true
-  # schedule:
-  #   - cron: '0 11 * * 1'   # Mondays 6 AM Eastern (11:00 UTC), when the owner turns it on
+  schedule:
+    - cron: '15 11 * * 1'   # Mondays, about 6:15 a.m. Eastern
 
 permissions:
   contents: write
