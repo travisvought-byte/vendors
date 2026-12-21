@@ -5,9 +5,9 @@
  "landing_url": "https://github.com/travisvought-byte/ohio-cannabis-directory",
  "evidence_level": "directory-verified",
  "kept_rule": "Every business and nonprofit row except those flagged out of scope, individuals and political parties. OCHBS 2026 exhibitors keep the event; direct OCHBS contacts are marked trade-show-contact. Contact people, emails and phones are not read.",
- "retrieved_on": "2026-12-15",
+ "retrieved_on": "2026-12-21",
  "read_from": "https://raw.githubusercontent.com/travisvought-byte/ohio-cannabis-directory/main/ohio-cannabis-directory.csv",
- "sha256": "fbb559b08d8beaef3b4c57620afa46f6cb974b0e6a629d1af8e751b258e1a705",
+ "sha256": "dbf8c7fb9c16a092bb81ce47bf40a59428d71cd43f8890ce588a96358cd675e5",
  "counts": {
   "read": 564,
   "kept": 514,
